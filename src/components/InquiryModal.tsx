@@ -20,7 +20,7 @@ const MODE_COPY: Record<
     eyebrow: "EXECUTIVE BRIEFING",
     title: "Book a Strategy Call",
     subtitle:
-      "Speak directly with Vexel AI engineering to scope your autonomous voice, chat, or scheduling deployment.",
+      "Speak directly with Vexalo AI engineering to scope your autonomous voice, chat, or scheduling deployment.",
     submitLabel: "Request Briefing",
   },
   project: {
@@ -32,9 +32,9 @@ const MODE_COPY: Record<
   },
   partner: {
     eyebrow: "PARTNER PROGRAM",
-    title: "Partner With Vexel AI",
+    title: "Partner With Vexalo AI",
     subtitle:
-      "Launch WhiteDesk & Resell infrastructure for your agency clients or join Vexel Partners with dedicated engineering support.",
+      "Launch WhiteDesk & Resell infrastructure for your agency clients or join Vexalo Partners with dedicated engineering support.",
     submitLabel: "Apply for Partnership",
   },
 };
@@ -174,11 +174,11 @@ export function InquiryModal({
                       <option value="CaseDesk (Legal)">
                         CaseDesk · Counsel AI · Intake Pro (Legal)
                       </option>
-                      <option value="Vexel Partners (Agency)">
-                        Vexel Partners · WhiteDesk · Resell (Agency)
+                      <option value="Vexalo Partners (Agency)">
+                        Vexalo Partners · WhiteDesk · Resell (Agency)
                       </option>
-                      <option value="Custom Vexel AI System">
-                        Custom Vexel AI System
+                      <option value="Custom Vexalo AI System">
+                        Custom Vexalo AI System
                       </option>
                     </select>
                   </div>
@@ -221,7 +221,7 @@ export function InquiryModal({
                 <Check className="h-5 w-5" />
               </div>
               <h3 className="text-xl font-semibold tracking-tight text-white">
-                Request Logged with Vexel AI
+                Request Logged with Vexalo AI
               </h3>
               <p className="mt-2 text-sm text-slate-400 max-w-sm mx-auto leading-relaxed">
                 Thank you, {name || "Partner"}. Our engineering team has queued

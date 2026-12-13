@@ -16,9 +16,9 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Vexel AI — Building Autonomous AI Systems for Modern Businesses",
+  title: "Vexalo AI — Building Autonomous AI Systems for Modern Businesses",
   description:
-    "Vexel AI is an applied AI development studio designing specialized voice, chat, and workflow automation products across high-value service industries.",
+    "Vexalo AI is an applied AI development studio designing specialized voice, chat, and workflow automation products across high-value service industries.",
 };
 
 export default function RootLayout({

@@ -47,7 +47,7 @@ function EcosystemLauncherContent() {
             </Link>
             <span className="hidden sm:inline-block text-slate-600">/</span>
             <span className="hidden sm:inline-block text-sm font-medium text-slate-300">
-              Vexel Ecosystem
+              Vexalo Ecosystem
             </span>
           </div>
 
@@ -57,7 +57,7 @@ function EcosystemLauncherContent() {
               className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-400 transition-colors hover:text-white"
             >
               <ArrowLeft className="h-4 w-4" />
-              Back to Vexel AI
+              Back to Vexalo AI
             </Link>
             <button
               type="button"
@@ -76,13 +76,13 @@ function EcosystemLauncherContent() {
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.03] px-3.5 py-1 text-xs font-medium tracking-widest uppercase text-slate-300">
               <Sparkles className="h-3 w-3" />
-              ECOSYSTEM LAUNCHER · BY VEXEL AI
+              ECOSYSTEM LAUNCHER · BY VEXALO AI
             </div>
             <h1 className="mt-5 text-4xl sm:text-5xl font-semibold tracking-tight text-white">
               Select Your Industry AI Platform
             </h1>
             <p className="mt-4 text-base sm:text-lg text-slate-400 leading-relaxed">
-              Every Vexel AI vertical ships pre-trained on domain workflows,
+              Every Vexalo AI vertical ships pre-trained on domain workflows,
               triage rules, and calendar synchronization—deployed custom to your
               business in 7 days.
             </p>
@@ -253,7 +253,7 @@ export default function EcosystemPage() {
     <Suspense
       fallback={
         <div className="min-h-screen bg-[#05070B] flex items-center justify-center text-sm text-slate-400">
-          Loading Vexel Ecosystem...
+          Loading Vexalo Ecosystem...
         </div>
       }
     >

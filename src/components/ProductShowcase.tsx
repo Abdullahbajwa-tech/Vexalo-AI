@@ -17,13 +17,13 @@ export function ProductShowcase() {
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
           <div>
             <p className="text-xs font-medium tracking-widest uppercase text-slate-400">
-              Vexel Ecosystem
+              Vexalo Ecosystem
             </p>
             <h2 className="mt-3 text-3xl sm:text-5xl font-semibold tracking-tight text-white">
               Our Products
             </h2>
             <p className="mt-3 text-base sm:text-lg text-slate-400 max-w-xl">
-              Purpose-built AI platforms developed and maintained by Vexel AI.
+              Purpose-built AI platforms developed and maintained by Vexalo AI.
             </p>
           </div>
           <Link
@@ -49,9 +49,9 @@ export function ProductShowcase() {
                 FLAGSHIP ECOSYSTEM
               </span>
               <h3 className="mt-5 text-3xl sm:text-4xl font-semibold tracking-tight text-white">
-                Vexel Desk Suite{" "}
+                Vexalo Desk Suite{" "}
                 <span className="font-normal text-slate-400">
-                  by Vexel AI
+                  by Vexalo AI
                 </span>
               </h3>
               <p className="mt-4 text-base sm:text-lg leading-relaxed text-slate-400 max-w-2xl">
@@ -80,7 +80,7 @@ export function ProductShowcase() {
                   <div className="flex items-center gap-2">
                     <span className="h-2 w-2 rounded-full bg-white" />
                     <span className="text-xs font-medium tracking-wide text-slate-200">
-                      Vexel Core Router
+                      Vexalo Core Router
                     </span>
                   </div>
                   <span className="text-[11px] font-mono text-slate-500">

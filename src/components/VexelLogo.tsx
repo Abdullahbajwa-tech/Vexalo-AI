@@ -81,7 +81,7 @@ export function VexelLogo({
       </svg>
       {showWordmark && (
         <span className="font-semibold tracking-tight text-white text-base sm:text-[17px]">
-          Vexel AI
+          Vexalo AI
         </span>
       )}
     </span>

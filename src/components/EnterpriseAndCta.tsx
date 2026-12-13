@@ -29,7 +29,7 @@ export function EnterpriseAndCta({ onOpenInquiry }: EnterpriseAndCtaProps) {
             Ready to Deploy Custom AI Across Your Business?
           </h2>
           <p className="mt-5 text-base sm:text-lg text-slate-400 max-w-2xl mx-auto leading-relaxed">
-            Work directly with Vexel AI to launch a tailored AI system in 7
+            Work directly with Vexalo AI to launch a tailored AI system in 7
             days—or partner with us as a white-label or commission partner.
           </p>
 

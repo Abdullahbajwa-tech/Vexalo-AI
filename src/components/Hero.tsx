@@ -33,7 +33,7 @@ export function Hero({ onOpenInquiry }: HeroProps) {
           {/* Eyebrow Pill */}
           <div className="mb-8 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.03] px-3.5 py-1 text-xs font-medium tracking-widest uppercase text-slate-300">
             <span className="h-1.5 w-1.5 rounded-full bg-white/80" />
-            INTRODUCING VEXEL AI
+            INTRODUCING VEXALO AI
           </div>
 
           {/* Main Display Headline */}
@@ -43,7 +43,7 @@ export function Hero({ onOpenInquiry }: HeroProps) {
 
           {/* Subheadline */}
           <p className="mt-6 text-lg text-slate-400 max-w-2xl mx-auto text-center leading-relaxed">
-            Vexel AI is an applied AI development studio designing specialized
+            Vexalo AI is an applied AI development studio designing specialized
             voice, chat, and workflow automation products across high-value
             service industries.
           </p>
@@ -54,14 +54,14 @@ export function Hero({ onOpenInquiry }: HeroProps) {
               href="/ecosystem"
               className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-medium text-black transition-all hover:bg-slate-200 hover:shadow-[0_0_30px_rgba(255,255,255,0.18)]"
             >
-              Launch Vexel Ecosystem ↗
+              Launch Vexalo Ecosystem ↗
             </Link>
             <button
               type="button"
               onClick={() => onOpenInquiry("partner")}
               className="inline-flex items-center justify-center rounded-full border border-white/15 bg-white/[0.04] px-7 py-3.5 text-sm font-medium text-white backdrop-blur-md transition-all hover:border-white/30 hover:bg-white/[0.08] cursor-pointer"
             >
-              Partner With Vexel AI
+              Partner With Vexalo AI
             </button>
           </div>
         </motion.div>

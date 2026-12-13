@@ -166,16 +166,16 @@ export const VEXEL_VERTICALS: VexelProductVertical[] = [
   },
   {
     id: "agency",
-    name: "Vexel Partners",
+    name: "Vexalo Partners",
     modules: ["WhiteDesk", "Resell"],
-    shortName: "Vexel Partners",
+    shortName: "Vexalo Partners",
     industry: "Marketing Agencies & AI Partners",
     tagline:
       "Multi-tenant white-label AI infrastructure (WhiteDesk) & wholesale partner resale engine (Resell).",
     price: "From $249/mo",
     turnaround: "7 Days",
     capabilities: [
-      "Vexel Partners: Dedicated onboarding & engineering SLA",
+      "Vexalo Partners: Dedicated onboarding & engineering SLA",
       "WhiteDesk: Full white-label branding under your agency domain",
       "Resell: Multi-client deployment with wholesale partner margins",
     ],
@@ -183,7 +183,7 @@ export const VEXEL_VERTICALS: VexelProductVertical[] = [
       "We manage 14 dental and medspa clients and want to offer AI reception under our own brand.",
     sampleResponse:
       "WhiteDesk provisions isolated client agents under your agency domain in days, while Resell manages wholesale margins and multi-tenant billing.",
-    bookingOutcome: "Vexel Partners · WhiteDesk Active · Resell Enabled",
+    bookingOutcome: "Vexalo Partners · WhiteDesk Active · Resell Enabled",
   },
 ];
 
