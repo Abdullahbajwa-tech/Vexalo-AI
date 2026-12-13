@@ -13,13 +13,13 @@ interface HeroProps {
 export function Hero({ onOpenInquiry }: HeroProps) {
   return (
     <section className="relative overflow-hidden pt-24 pb-20 sm:pt-32 sm:pb-28">
-      {/* Subtle monochrome specular horizon glow */}
+      {/* Subtle monochrome specular horizon glow (GPU-friendly radial gradient, no blur pass) */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute left-1/2 top-0 -translate-x-1/2 h-[420px] w-[920px] rounded-full opacity-60 blur-3xl"
+        className="pointer-events-none absolute left-1/2 top-0 -translate-x-1/2 h-[460px] w-[960px] opacity-80"
         style={{
           background:
-            "radial-gradient(ellipse at center, rgba(226, 232, 240, 0.11) 0%, rgba(148, 163, 184, 0.04) 42%, transparent 72%)",
+            "radial-gradient(ellipse at center top, rgba(226, 232, 240, 0.11) 0%, rgba(148, 163, 184, 0.04) 40%, transparent 70%)",
         }}
       />
 
