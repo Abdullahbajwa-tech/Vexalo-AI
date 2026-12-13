@@ -1,6 +1,7 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import { SmoothScrollProvider } from "@/components/SmoothScrollProvider";
+import { StructuredData } from "@/components/StructuredData";
 import "./globals.css";
 
 const inter = Inter({
@@ -15,10 +16,83 @@ const plusJakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
+const SITE_URL = "https://vexalo-ai.vercel.app";
+
+export const viewport: Viewport = {
+  themeColor: "#05070B",
+  colorScheme: "dark",
+};
+
 export const metadata: Metadata = {
-  title: "Vexalo AI — Building Autonomous AI Systems for Modern Businesses",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "Vexalo AI — Building Autonomous AI Systems for Modern Businesses",
+    template: "%s | Vexalo AI",
+  },
   description:
-    "Vexalo AI is an applied AI development studio designing specialized voice, chat, and workflow automation products across high-value service industries.",
+    "Vexalo AI is an applied AI development studio designing specialized voice, chat, and workflow automation products across Dental (SmileDesk), Real Estate (KeyDesk), MedSpa (GlowDesk), Legal (CaseDesk), and Agencies (Vexalo Partners).",
+  keywords: [
+    "Vexalo AI",
+    "autonomous AI systems",
+    "AI receptionist",
+    "AI voice agent",
+    "AI appointment booking",
+    "SmileDesk",
+    "ChairFill",
+    "Recall AI",
+    "KeyDesk",
+    "LeadKey",
+    "Showing AI",
+    "GlowDesk",
+    "BookBeauty",
+    "CaseDesk",
+    "Counsel AI",
+    "Intake Pro",
+    "Vexalo Partners",
+    "WhiteDesk",
+    "white-label AI receptionist",
+  ],
+  authors: [{ name: "Abdullah Bajwa" }],
+  creator: "Vexalo AI",
+  publisher: "Vexalo AI",
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: SITE_URL,
+    siteName: "Vexalo AI",
+    title: "Vexalo AI — Building Autonomous AI Systems for Modern Businesses",
+    description:
+      "Applied AI development studio building 24/7 autonomous voice, chat, and scheduling platforms deployed in 7 days.",
+    images: [
+      {
+        url: "/vexel-brand-mark.jpg",
+        width: 1024,
+        height: 1024,
+        alt: "Vexalo AI Brand Mark",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Vexalo AI — Building Autonomous AI Systems for Modern Businesses",
+    description:
+      "Applied AI development studio building 24/7 autonomous voice, chat, and scheduling platforms deployed in 7 days.",
+    images: ["/vexel-brand-mark.jpg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
 };
 
 export default function RootLayout({
@@ -32,6 +106,7 @@ export default function RootLayout({
       className={`${inter.variable} ${plusJakarta.variable} dark h-full antialiased`}
     >
       <body className="min-h-full bg-[#05070B] text-white flex flex-col">
+        <StructuredData />
         <SmoothScrollProvider>{children}</SmoothScrollProvider>
       </body>
     </html>
