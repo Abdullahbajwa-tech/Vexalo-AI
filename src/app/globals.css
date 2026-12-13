@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+:root {
+  --background: #05070b;
+  --surface: #0b0f17;
+  --surface-elevated: #101622;
+  --foreground: #ffffff;
+  --muted: #94a3b8;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --specular: rgba(226, 232, 240, 0.14);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-jakarta), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background-color: #05070b;
+  color: #ffffff;
+  font-family: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+/* Subtle specular hairline highlight for executive monochrome surfaces */
+.specular-card {
+  position: relative;
+  background-color: #0b0f17;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: border-color 240ms ease, background-color 240ms ease, transform 240ms ease;
+}
+
+.specular-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.14) 0%,
+    rgba(255, 255, 255, 0.02) 40%,
+    transparent 100%
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  opacity: 0.45;
+  transition: opacity 240ms ease;
+}
+
+.specular-card:hover {
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+.specular-card:hover::before {
+  opacity: 0.9;
+}
