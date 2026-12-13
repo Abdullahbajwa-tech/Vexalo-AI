@@ -49,6 +49,37 @@ export function StructuredData() {
     })),
   };
 
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: [
+      {
+        "@type": "Question",
+        name: "What is Vexalo AI?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Vexalo AI is an applied AI development studio founded by Abdullah Bajwa that builds 24/7 autonomous voice, chat, and appointment-booking systems for service businesses.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "How fast does Vexalo AI deploy a custom AI receptionist?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Vexalo AI completes domain training, custom UI and voice/chat integration, and live deployment in 7 days with ongoing monthly management.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "What products are part of the Vexalo AI ecosystem?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "The Vexalo AI ecosystem includes SmileDesk (ChairFill & Recall AI) for Dental Clinics, KeyDesk (LeadKey & Showing AI) for Real Estate, GlowDesk (BookBeauty) for MedSpas & Salons, CaseDesk (Counsel AI & Intake Pro) for Law Firms, and Vexalo Partners (WhiteDesk & Resell) for Marketing Agencies.",
+        },
+      },
+    ],
+  };
+
   return (
     <>
       <script
@@ -67,6 +98,12 @@ export function StructuredData() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(softwareSuiteSchema),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(faqSchema),
         }}
       />
     </>

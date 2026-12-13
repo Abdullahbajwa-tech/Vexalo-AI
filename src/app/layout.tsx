@@ -66,21 +66,12 @@ export const metadata: Metadata = {
     title: "Vexalo AI — Building Autonomous AI Systems for Modern Businesses",
     description:
       "Applied AI development studio building 24/7 autonomous voice, chat, and scheduling platforms deployed in 7 days.",
-    images: [
-      {
-        url: "/vexel-brand-mark.jpg",
-        width: 1024,
-        height: 1024,
-        alt: "Vexalo AI Brand Mark",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Vexalo AI — Building Autonomous AI Systems for Modern Businesses",
     description:
       "Applied AI development studio building 24/7 autonomous voice, chat, and scheduling platforms deployed in 7 days.",
-    images: ["/vexel-brand-mark.jpg"],
   },
   robots: {
     index: true,
