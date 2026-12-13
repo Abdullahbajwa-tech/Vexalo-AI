@@ -12,7 +12,7 @@ export function Footer() {
             <VexelLogo size={26} />
           </Link>
           <p className="mt-3 text-xs text-slate-500">
-            © 2026 Vexalo AI. Founded &amp; managed by Abdullah Bajwa.
+            © 2026 Vexalo AI. Founded &amp; managed by Muhammed Abdullah Bajwa.
           </p>
         </div>
 

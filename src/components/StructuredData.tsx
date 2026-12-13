@@ -12,7 +12,7 @@ export function StructuredData() {
       "Vexalo AI is an applied AI development studio designing specialized voice, chat, and workflow automation products across high-value service industries.",
     founder: {
       "@type": "Person",
-      name: "Abdullah Bajwa",
+      name: "Muhammed Abdullah Bajwa",
     },
     sameAs: ["https://github.com/Abdullahbajwa-tech/Vexalo-AI"],
   };
@@ -58,7 +58,15 @@ export function StructuredData() {
         name: "What is Vexalo AI?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Vexalo AI is an applied AI development studio founded by Abdullah Bajwa that builds 24/7 autonomous voice, chat, and appointment-booking systems for service businesses.",
+          text: "Vexalo AI is an applied AI development studio founded by Muhammed Abdullah Bajwa that builds 24/7 autonomous voice, chat, and appointment-booking systems for service businesses.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Who is the founder of Vexalo AI?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Vexalo AI was founded and is managed by Muhammed Abdullah Bajwa.",
         },
       },
       {

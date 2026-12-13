@@ -51,8 +51,10 @@ export const metadata: Metadata = {
     "Vexalo Partners",
     "WhiteDesk",
     "white-label AI receptionist",
+    "Muhammed Abdullah Bajwa",
+    "Vexalo AI founder",
   ],
-  authors: [{ name: "Abdullah Bajwa" }],
+  authors: [{ name: "Muhammed Abdullah Bajwa" }],
   creator: "Vexalo AI",
   publisher: "Vexalo AI",
   alternates: {

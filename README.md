@@ -20,4 +20,4 @@ Vexalo AI is an applied AI development studio designing specialized 24/7 voice, 
 
 ---
 
-© 2026 Vexalo AI. Founded & managed by Abdullah Bajwa.
+© 2026 Vexalo AI. Founded & managed by Muhammed Abdullah Bajwa.
