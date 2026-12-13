@@ -88,6 +88,9 @@ export const metadata: Metadata = {
   },
   verification: {
     google: "P2fnIDbv9ZFLJpQgNfSZbeq_ajlzU99L-92o8J1dMVY",
+    other: {
+      "msvalidate.01": "256AC4DFE903004AAB717823FE32E27A",
+    },
   },
 };
 
