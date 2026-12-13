@@ -51,10 +51,10 @@ export function Hero({ onOpenInquiry }: HeroProps) {
           {/* Primary CTAs */}
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
-              href="/slotflow"
+              href="/ecosystem"
               className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-medium text-black transition-all hover:bg-slate-200 hover:shadow-[0_0_30px_rgba(255,255,255,0.18)]"
             >
-              Launch SlotFlow Ecosystem ↗
+              Launch Vexel Ecosystem ↗
             </Link>
             <button
               type="button"

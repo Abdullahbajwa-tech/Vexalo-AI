@@ -16,9 +16,10 @@ export interface EngineeringPillar {
   spec: string;
 }
 
-export interface SlotFlowVertical {
+export interface VexelProductVertical {
   id: string;
   name: string;
+  modules: string[];
   shortName: string;
   industry: string;
   tagline: string;
@@ -78,101 +79,111 @@ export const ENGINEERING_PILLARS: EngineeringPillar[] = [
   },
 ];
 
-export const SLOTFLOW_VERTICALS: SlotFlowVertical[] = [
+export const VEXEL_VERTICALS: VexelProductVertical[] = [
   {
     id: "dental",
-    name: "SlotFlow Dental",
-    shortName: "Dental",
+    name: "SmileDesk",
+    modules: ["ChairFill", "Recall AI"],
+    shortName: "SmileDesk",
     industry: "Dental Clinics & Orthodontics",
-    tagline: "Patient triage, treatment FAQs & automated chair booking",
+    tagline:
+      "Patient triage, treatment FAQs, automated chair booking (ChairFill) & patient reactivation (Recall AI).",
     price: "From $49/mo",
     turnaround: "7 Days",
     capabilities: [
-      "Emergency vs. routine patient triage",
-      "Insurance & treatment FAQ resolution",
-      "Direct dental chair & hygienist scheduling",
+      "SmileDesk AI: Emergency vs. routine patient triage & FAQs",
+      "ChairFill: Direct dental chair & hygienist scheduling",
+      "Recall AI: Automated overdue hygiene & follow-up reactivation",
     ],
     samplePrompt:
       "Hi, I chipped a molar this morning and I'm in pain. Do you have any openings today?",
     sampleResponse:
-      "I can prioritize an emergency exam for you today. Dr. Patel has a 2:30 PM chair opening—shall I reserve that and send your intake form?",
-    bookingOutcome: "Confirmed · Emergency Chair 2 · SMS Intake Sent",
+      "I can prioritize an emergency exam for you today via ChairFill. Dr. Patel has a 2:30 PM opening—shall I reserve that and send your intake form?",
+    bookingOutcome: "SmileDesk · ChairFill Confirmed 2:30 PM · Recall Synced",
   },
   {
     id: "realty",
-    name: "SlotFlow Realty",
-    shortName: "Realty",
+    name: "KeyDesk",
+    modules: ["LeadKey", "Showing AI"],
+    shortName: "KeyDesk",
     industry: "Real Estate Brokerages & Property Groups",
-    tagline: "24/7 buyer/renter qualification & property viewing scheduling",
+    tagline:
+      "24/7 buyer & renter qualification (LeadKey) and automated property viewing scheduling (Showing AI).",
     price: "From $99/mo",
     turnaround: "7 Days",
     capabilities: [
-      "Budget, timeline & pre-approval qualification",
-      "Multi-listing availability & neighborhood Q&A",
-      "Automated agent calendar & CRM lead sync",
+      "KeyDesk Core: Multi-listing availability & neighborhood Q&A",
+      "LeadKey: Budget, timeline & pre-approval qualification",
+      "Showing AI: Automated agent calendar & property tour booking",
     ],
     samplePrompt:
       "Is the 3-bedroom townhouse on Oakridge still available to tour this weekend?",
     sampleResponse:
-      "Yes, 412 Oakridge is available. Are you pre-approved or purchasing with cash? I have viewing windows Saturday at 11:00 AM or Sunday at 1:30 PM.",
-    bookingOutcome: "Qualified Lead · Viewing Set Sat 11:00 AM · CRM Synced",
+      "Yes, 412 Oakridge is available. LeadKey just needs your timeline and pre-approval status, and Showing AI can lock in Saturday at 11:00 AM.",
+    bookingOutcome: "KeyDesk · LeadKey Qualified · Showing AI Sat 11:00 AM",
   },
   {
     id: "aesthetics",
-    name: "SlotFlow Aesthetics",
-    shortName: "Aesthetics",
+    name: "GlowDesk",
+    modules: ["BookBeauty"],
+    shortName: "GlowDesk",
     industry: "MedSpas, Dermatology & Luxury Salons",
-    tagline: "Treatment menu concierge & pre-care booking for MedSpas & Salons",
+    tagline:
+      "Treatment menu concierge, pre-care screening & instant aesthetic booking (BookBeauty).",
     price: "From $69/mo",
     turnaround: "7 Days",
     capabilities: [
-      "Contraindication & pre-care screening",
-      "Treatment menu & package recommendations",
-      "Deposit-ready consultation booking",
+      "GlowDesk Concierge: Treatment menu & package recommendations",
+      "Pre-Care Screening: Contraindication & recovery guidance",
+      "BookBeauty: Deposit-ready consultation & treatment booking",
     ],
     samplePrompt:
       "I'm interested in microneedling before an event next Friday—is there downtime?",
     sampleResponse:
-      "Expect 24–48 hours of mild redness, so booking early this week is ideal. Would you like a 15-minute consultation or direct treatment slot tomorrow?",
-    bookingOutcome: "Pre-Screened · Consultation Booked · Pre-Care Sent",
+      "Expect 24–48 hours of mild redness, so booking early this week is ideal. BookBeauty has a consultation or treatment slot open tomorrow at 1:00 PM.",
+    bookingOutcome: "GlowDesk · Pre-Screened · BookBeauty Confirmed",
   },
   {
     id: "legal",
-    name: "SlotFlow Legal",
-    shortName: "Legal",
+    name: "CaseDesk",
+    modules: ["Counsel AI", "Intake Pro"],
+    shortName: "CaseDesk",
     industry: "Law Firms & Advisory Practices",
-    tagline: "Confidential client intake & consultation routing for Law & Consulting",
+    tagline:
+      "Confidential client intake (Intake Pro), conflict screening & consultation routing (Counsel AI).",
     price: "From $119/mo",
     turnaround: "7 Days",
     capabilities: [
-      "Structured conflict-check & case categorization",
-      "Practice-area attorney routing",
-      "Encrypted intake summary to partner inbox",
+      "CaseDesk Core: Practice-area routing & encrypted matter logs",
+      "Intake Pro: Structured conflict-check & case categorization",
+      "Counsel AI: Automated partner consultation scheduling & briefs",
     ],
     samplePrompt:
       "I need to speak with an attorney regarding a commercial lease dispute in Austin.",
     sampleResponse:
-      "Understood. I'll collect your entity name and opposing party for a quick conflict check, then schedule a confidential 20-minute consult with our commercial partner.",
-    bookingOutcome: "Conflict Check Logged · Partner Consult Scheduled",
+      "Understood. Intake Pro will log your entity and opposing party for a conflict check, then Counsel AI will schedule a confidential 20-minute partner consult.",
+    bookingOutcome: "CaseDesk · Intake Pro Logged · Counsel AI Scheduled",
   },
   {
     id: "agency",
-    name: "SlotFlow Agency (White-Label)",
-    shortName: "Agency",
+    name: "Vexel Partners",
+    modules: ["WhiteDesk", "Resell"],
+    shortName: "Vexel Partners",
     industry: "Marketing Agencies & AI Partners",
-    tagline: "Multi-tenant AI receptionist infrastructure for marketing agencies",
+    tagline:
+      "Multi-tenant white-label AI infrastructure (WhiteDesk) & wholesale partner resale engine (Resell).",
     price: "From $249/mo",
     turnaround: "7 Days",
     capabilities: [
-      "Full white-label branding under your agency",
-      "Unified multi-client deployment & billing",
-      "Dedicated onboarding & engineering support",
+      "Vexel Partners: Dedicated onboarding & engineering SLA",
+      "WhiteDesk: Full white-label branding under your agency domain",
+      "Resell: Multi-client deployment with wholesale partner margins",
     ],
     samplePrompt:
       "We manage 14 dental and medspa clients and want to offer AI reception under our own brand.",
     sampleResponse:
-      "Your agency workspace provisions isolated client agents in days—complete with custom domain, branded voice/chat widgets, and wholesale partner margins.",
-    bookingOutcome: "Multi-Tenant Workspace Ready · Partner Margin Active",
+      "WhiteDesk provisions isolated client agents under your agency domain in days, while Resell manages wholesale margins and multi-tenant billing.",
+    bookingOutcome: "Vexel Partners · WhiteDesk Active · Resell Enabled",
   },
 ];
 
@@ -202,7 +213,7 @@ export const PROCESS_STEPS: ProcessStep[] = [
 
 export const FOOTER_LINKS: NavLinkItem[] = [
   { label: "Products", href: "/#products" },
-  { label: "SlotFlow", href: "/slotflow" },
+  { label: "Ecosystem", href: "/ecosystem" },
   { label: "Partner Program", href: "/#enterprise" },
   { label: "Contact", href: "/#about" },
 ];

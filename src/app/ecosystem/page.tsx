@@ -5,25 +5,36 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { motion } from "framer-motion";
 import { ArrowLeft, Check, ArrowUpRight, Sparkles } from "lucide-react";
-import { SLOTFLOW_VERTICALS, type SlotFlowVertical } from "@/lib/vexel-data";
+import { VEXEL_VERTICALS, type VexelProductVertical } from "@/lib/vexel-data";
 import { VexelLogo } from "@/components/VexelLogo";
 import { Footer } from "@/components/Footer";
 import { InquiryModal, type InquiryMode } from "@/components/InquiryModal";
 
-function SlotFlowLauncherContent() {
+function EcosystemLauncherContent() {
   const searchParams = useSearchParams();
   const initialParam = searchParams.get("vertical");
 
   const [selectedId, setSelectedId] = useState<string>(
-    SLOTFLOW_VERTICALS.some((v) => v.id === initialParam)
+    VEXEL_VERTICALS.some((v) => v.id === initialParam)
       ? (initialParam as string)
-      : SLOTFLOW_VERTICALS[0].id
+      : VEXEL_VERTICALS[0].id
   );
   const [inquiryMode, setInquiryMode] = useState<InquiryMode>(null);
 
-  const active: SlotFlowVertical =
-    SLOTFLOW_VERTICALS.find((v) => v.id === selectedId) ??
-    SLOTFLOW_VERTICALS[0];
+  const active: VexelProductVertical =
+    VEXEL_VERTICALS.find((v) => v.id === selectedId) ?? VEXEL_VERTICALS[0];
+
+  const modalDefaultVertical = `${active.name} (${
+    active.id === "dental"
+      ? "Dental"
+      : active.id === "realty"
+        ? "Real Estate"
+        : active.id === "aesthetics"
+          ? "MedSpa & Salon"
+          : active.id === "legal"
+            ? "Legal"
+            : "Agency"
+  })`;
 
   return (
     <div className="min-h-screen flex flex-col bg-[#05070B] text-white">
@@ -36,7 +47,7 @@ function SlotFlowLauncherContent() {
             </Link>
             <span className="hidden sm:inline-block text-slate-600">/</span>
             <span className="hidden sm:inline-block text-sm font-medium text-slate-300">
-              SlotFlow Ecosystem
+              Vexel Ecosystem
             </span>
           </div>
 
@@ -65,13 +76,13 @@ function SlotFlowLauncherContent() {
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.03] px-3.5 py-1 text-xs font-medium tracking-widest uppercase text-slate-300">
               <Sparkles className="h-3 w-3" />
-              SLOTFLOW LAUNCHER · BY VEXEL AI
+              ECOSYSTEM LAUNCHER · BY VEXEL AI
             </div>
             <h1 className="mt-5 text-4xl sm:text-5xl font-semibold tracking-tight text-white">
-              Select Your Industry AI Receptionist
+              Select Your Industry AI Platform
             </h1>
             <p className="mt-4 text-base sm:text-lg text-slate-400 leading-relaxed">
-              Every SlotFlow vertical ships pre-trained on domain workflows,
+              Every Vexel AI vertical ships pre-trained on domain workflows,
               triage rules, and calendar synchronization—deployed custom to your
               business in 7 days.
             </p>
@@ -81,7 +92,7 @@ function SlotFlowLauncherContent() {
           <div className="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8">
             {/* Left: Industry Selector List */}
             <div className="lg:col-span-5 space-y-3">
-              {SLOTFLOW_VERTICALS.map((vertical) => {
+              {VEXEL_VERTICALS.map((vertical) => {
                 const isActive = vertical.id === active.id;
                 return (
                   <button
@@ -102,9 +113,13 @@ function SlotFlowLauncherContent() {
                         {vertical.price}
                       </span>
                     </div>
-                    <p className="mt-1.5 text-xs text-slate-400">
-                      {vertical.industry}
-                    </p>
+                    <div className="mt-1 flex flex-wrap items-center gap-1.5 text-xs text-slate-400">
+                      <span>{vertical.industry}</span>
+                      <span className="text-slate-600">·</span>
+                      <span className="text-slate-300">
+                        {vertical.modules.join(", ")}
+                      </span>
+                    </div>
                   </button>
                 );
               })}
@@ -116,7 +131,7 @@ function SlotFlowLauncherContent() {
                 key={active.id}
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
+                transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
                 className="specular-card rounded-3xl bg-[#0B0F17] p-7 sm:p-10"
               >
                 <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/[0.08] pb-6">
@@ -127,6 +142,16 @@ function SlotFlowLauncherContent() {
                     <h2 className="mt-1.5 text-2xl sm:text-3xl font-semibold tracking-tight text-white">
                       {active.name}
                     </h2>
+                    <div className="mt-2.5 flex flex-wrap gap-1.5">
+                      {active.modules.map((mod) => (
+                        <span
+                          key={mod}
+                          className="rounded-full border border-white/15 bg-white/[0.04] px-2.5 py-0.5 text-[11px] font-medium text-slate-200"
+                        >
+                          {mod}
+                        </span>
+                      ))}
+                    </div>
                   </div>
                   <div className="text-right">
                     <div className="text-xl font-semibold text-white">
@@ -195,7 +220,7 @@ function SlotFlowLauncherContent() {
                     onClick={() => setInquiryMode("project")}
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-medium text-black transition-all hover:bg-slate-200 cursor-pointer"
                   >
-                    Launch {active.shortName} Deployment
+                    Launch {active.shortName}
                     <ArrowUpRight className="h-4 w-4" />
                   </button>
                   <button
@@ -203,7 +228,7 @@ function SlotFlowLauncherContent() {
                     onClick={() => setInquiryMode("partner")}
                     className="w-full sm:w-auto inline-flex items-center justify-center rounded-full border border-white/15 bg-white/[0.03] px-6 py-3 text-sm font-medium text-white transition-all hover:border-white/30 hover:bg-white/[0.07] cursor-pointer"
                   >
-                    White-Label / Partner Inquiry
+                    WhiteDesk / Partner Inquiry
                   </button>
                 </div>
               </motion.div>
@@ -217,22 +242,22 @@ function SlotFlowLauncherContent() {
       <InquiryModal
         mode={inquiryMode}
         onClose={() => setInquiryMode(null)}
-        defaultVertical={active.name}
+        defaultVertical={modalDefaultVertical}
       />
     </div>
   );
 }
 
-export default function SlotFlowPage() {
+export default function EcosystemPage() {
   return (
     <Suspense
       fallback={
         <div className="min-h-screen bg-[#05070B] flex items-center justify-center text-sm text-slate-400">
-          Loading SlotFlow Ecosystem...
+          Loading Vexel Ecosystem...
         </div>
       }
     >
-      <SlotFlowLauncherContent />
+      <EcosystemLauncherContent />
     </Suspense>
   );
 }

@@ -34,7 +34,7 @@ const MODE_COPY: Record<
     eyebrow: "PARTNER PROGRAM",
     title: "Partner With Vexel AI",
     subtitle:
-      "Launch white-label SlotFlow infrastructure for your clients or join as a commission partner with dedicated engineering support.",
+      "Launch WhiteDesk & Resell infrastructure for your agency clients or join Vexel Partners with dedicated engineering support.",
     submitLabel: "Apply for Partnership",
   },
 };
@@ -42,7 +42,7 @@ const MODE_COPY: Record<
 export function InquiryModal({
   mode,
   onClose,
-  defaultVertical = "SlotFlow Dental",
+  defaultVertical = "SmileDesk (Dental)",
 }: InquiryModalProps) {
   const [submitted, setSubmitted] = useState(false);
   const [name, setName] = useState("");
@@ -162,14 +162,20 @@ export function InquiryModal({
                       onChange={(e) => setVertical(e.target.value)}
                       className="w-full rounded-xl border border-white/10 bg-[#05070B] px-3.5 py-2.5 text-sm text-white focus:border-white/30 focus:outline-none"
                     >
-                      <option value="SlotFlow Dental">SlotFlow Dental</option>
-                      <option value="SlotFlow Realty">SlotFlow Realty</option>
-                      <option value="SlotFlow Aesthetics">
-                        SlotFlow Aesthetics
+                      <option value="SmileDesk (Dental)">
+                        SmileDesk · ChairFill · Recall AI (Dental)
                       </option>
-                      <option value="SlotFlow Legal">SlotFlow Legal</option>
-                      <option value="SlotFlow Agency (White-Label)">
-                        SlotFlow Agency (White-Label)
+                      <option value="KeyDesk (Real Estate)">
+                        KeyDesk · LeadKey · Showing AI (Real Estate)
+                      </option>
+                      <option value="GlowDesk (MedSpa & Salon)">
+                        GlowDesk · BookBeauty (MedSpa &amp; Salon)
+                      </option>
+                      <option value="CaseDesk (Legal)">
+                        CaseDesk · Counsel AI · Intake Pro (Legal)
+                      </option>
+                      <option value="Vexel Partners (Agency)">
+                        Vexel Partners · WhiteDesk · Resell (Agency)
                       </option>
                       <option value="Custom Vexel AI System">
                         Custom Vexel AI System
