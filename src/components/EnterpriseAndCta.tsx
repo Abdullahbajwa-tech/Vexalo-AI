@@ -32,6 +32,13 @@ export function EnterpriseAndCta({ onOpenInquiry }: EnterpriseAndCtaProps) {
             Work directly with Vexalo AI to launch a tailored AI system in 7
             days—or partner with us as a white-label or commission partner.
           </p>
+          <p className="mt-3 text-xs tracking-wide text-slate-400">
+            Founded &amp; led by{" "}
+            <span className="text-white font-medium">
+              Muhammed Abdullah Bajwa
+            </span>
+            .
+          </p>
 
           <div className="mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
             <button
