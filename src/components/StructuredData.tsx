@@ -16,7 +16,7 @@ export function StructuredData() {
     },
     sameAs: [
       "https://github.com/Abdullahbajwa-tech/Vexalo-AI",
-      "https://www.linkedin.com/company/145594089/",
+      "https://www.linkedin.com/company/vexalo-ai/",
     ],
   };
 
