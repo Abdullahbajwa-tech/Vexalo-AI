@@ -14,7 +14,10 @@ export function StructuredData() {
       "@type": "Person",
       name: "Muhammed Abdullah Bajwa",
     },
-    sameAs: ["https://github.com/Abdullahbajwa-tech/Vexalo-AI"],
+    sameAs: [
+      "https://github.com/Abdullahbajwa-tech/Vexalo-AI",
+      "https://www.linkedin.com/company/145594089/",
+    ],
   };
 
   const websiteSchema = {

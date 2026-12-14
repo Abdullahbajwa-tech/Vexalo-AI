@@ -215,5 +215,6 @@ export const FOOTER_LINKS: NavLinkItem[] = [
   { label: "Products", href: "/#products" },
   { label: "Ecosystem", href: "/ecosystem" },
   { label: "Partner Program", href: "/#enterprise" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/company/145594089/" },
   { label: "Contact", href: "/#about" },
 ];
