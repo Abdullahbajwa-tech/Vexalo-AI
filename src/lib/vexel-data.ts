@@ -213,7 +213,7 @@ export const PROCESS_STEPS: ProcessStep[] = [
 
 export const FOOTER_LINKS: NavLinkItem[] = [
   { label: "Products", href: "/#products" },
-  { label: "Ecosystem", href: "/ecosystem" },
+  { label: "Capabilities", href: "/#capabilities" },
   { label: "Partner Program", href: "/#enterprise" },
   { label: "LinkedIn", href: "https://www.linkedin.com/company/vexalo-ai/" },
   { label: "Contact", href: "/#about" },

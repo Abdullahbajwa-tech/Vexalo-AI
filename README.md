@@ -5,7 +5,7 @@
 Vexalo AI is an applied AI development studio designing specialized 24/7 voice, chat, and workflow automation products across high-value service industries—deployed custom in 7 days.
 
 - **Website:** https://vexalo-ai.vercel.app
-- **Ecosystem Launcher:** https://vexalo-ai.vercel.app/ecosystem
+- **Products & Ecosystem:** https://vexalo-ai.vercel.app/#products
 - **Sitemap:** https://vexalo-ai.vercel.app/sitemap.xml
 
 ## Product Ecosystem

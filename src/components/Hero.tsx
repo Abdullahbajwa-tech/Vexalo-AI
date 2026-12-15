@@ -1,7 +1,6 @@
 "use client";
 
 import React from "react";
-import Link from "next/link";
 import { motion } from "framer-motion";
 import { STUDIO_METRICS } from "@/lib/vexel-data";
 import type { InquiryMode } from "./InquiryModal";
@@ -50,12 +49,12 @@ export function Hero({ onOpenInquiry }: HeroProps) {
 
           {/* Primary CTAs */}
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link
-              href="/ecosystem"
+            <a
+              href="#products"
               className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-medium text-black transition-all hover:bg-slate-200 hover:shadow-[0_0_30px_rgba(255,255,255,0.18)]"
             >
               Launch Vexalo Ecosystem ↗
-            </Link>
+            </a>
             <button
               type="button"
               onClick={() => onOpenInquiry("partner")}

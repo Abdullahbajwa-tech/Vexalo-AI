@@ -42,7 +42,7 @@ export function StructuredData() {
         applicationCategory: "BusinessApplication",
         operatingSystem: "Web",
         description: product.tagline,
-        url: `https://vexalo-ai.vercel.app/ecosystem?vertical=${product.id}`,
+        url: "https://vexalo-ai.vercel.app/#products",
         offers: {
           "@type": "Offer",
           priceCurrency: "USD",

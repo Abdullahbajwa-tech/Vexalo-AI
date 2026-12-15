@@ -1,12 +1,33 @@
 "use client";
 
 import React from "react";
-import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowUpRight, CheckCircle2 } from "lucide-react";
 import { VEXEL_VERTICALS } from "@/lib/vexel-data";
+import type { InquiryMode } from "./InquiryModal";
 
-export function ProductShowcase() {
+interface ProductShowcaseProps {
+  onOpenInquiry?: (
+    mode: Exclude<InquiryMode, null>,
+    verticalName?: string
+  ) => void;
+}
+
+const VERTICAL_OPTION_MAP: Record<string, string> = {
+  dental: "SmileDesk (Dental)",
+  realty: "KeyDesk (Real Estate)",
+  aesthetics: "GlowDesk (MedSpa & Salon)",
+  legal: "CaseDesk (Legal)",
+  agency: "Vexalo Partners (Agency)",
+};
+
+export function ProductShowcase({ onOpenInquiry }: ProductShowcaseProps) {
+  const handleSelectProduct = (verticalLabel?: string) => {
+    if (onOpenInquiry) {
+      onOpenInquiry("project", verticalLabel);
+    }
+  };
+
   return (
     <section
       id="products"
@@ -26,12 +47,12 @@ export function ProductShowcase() {
               Purpose-built AI platforms developed and maintained by Vexalo AI.
             </p>
           </div>
-          <Link
-            href="/ecosystem"
+          <a
+            href="#enterprise"
             className="inline-flex items-center gap-2 text-sm font-medium text-slate-300 transition-colors hover:text-white"
           >
-            View All 5 Verticals <ArrowUpRight className="h-4 w-4" />
-          </Link>
+            Deploy Custom AI <ArrowUpRight className="h-4 w-4" />
+          </a>
         </div>
 
         {/* Featured Flagship Card (Full-Width Split Card) */}
@@ -61,12 +82,13 @@ export function ProductShowcase() {
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-4">
-                <Link
-                  href="/ecosystem"
-                  className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-medium text-black transition-all hover:bg-slate-200"
+                <button
+                  type="button"
+                  onClick={() => handleSelectProduct("SmileDesk (Dental)")}
+                  className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-medium text-black transition-all hover:bg-slate-200 cursor-pointer"
                 >
-                  Open Ecosystem Launcher →
-                </Link>
+                  Start 7-Day Deployment →
+                </button>
                 <span className="text-xs text-slate-400">
                   5 vertical platforms · 7-day custom deployment
                 </span>
@@ -90,10 +112,13 @@ export function ProductShowcase() {
 
                 <div className="mt-4 space-y-2.5">
                   {VEXEL_VERTICALS.map((v) => (
-                    <Link
+                    <button
                       key={v.id}
-                      href={`/ecosystem?vertical=${v.id}`}
-                      className="flex items-center justify-between rounded-xl border border-white/[0.06] bg-white/[0.02] px-3.5 py-2.5 text-xs transition-colors hover:border-white/20 hover:bg-white/[0.05]"
+                      type="button"
+                      onClick={() =>
+                        handleSelectProduct(VERTICAL_OPTION_MAP[v.id])
+                      }
+                      className="w-full flex items-center justify-between rounded-xl border border-white/[0.06] bg-white/[0.02] px-3.5 py-2.5 text-xs transition-colors hover:border-white/20 hover:bg-white/[0.05] cursor-pointer text-left"
                     >
                       <div className="flex items-center gap-2 min-w-0">
                         <span className="font-medium text-white">
@@ -106,7 +131,7 @@ export function ProductShowcase() {
                       <span className="text-slate-400 shrink-0 ml-2">
                         {v.price}
                       </span>
-                    </Link>
+                    </button>
                   ))}
                 </div>
 
@@ -135,9 +160,12 @@ export function ProductShowcase() {
                 ease: [0.22, 1, 0.36, 1],
               }}
             >
-              <Link
-                href={`/ecosystem?vertical=${vertical.id}`}
-                className="specular-card group flex h-full flex-col justify-between rounded-2xl bg-[#0B0F17] p-7"
+              <button
+                type="button"
+                onClick={() =>
+                  handleSelectProduct(VERTICAL_OPTION_MAP[vertical.id])
+                }
+                className="specular-card group flex h-full w-full text-left flex-col justify-between rounded-2xl bg-[#0B0F17] p-7 cursor-pointer"
               >
                 <div>
                   <div className="flex items-center justify-between">
@@ -167,15 +195,15 @@ export function ProductShowcase() {
                   </p>
                 </div>
 
-                <div className="mt-6 pt-4 border-t border-white/[0.08] flex items-center justify-between">
+                <div className="mt-6 pt-4 border-t border-white/[0.08] flex items-center justify-between w-full">
                   <span className="text-xs font-medium text-white">
                     {vertical.price}
                   </span>
                   <span className="text-xs text-slate-400 group-hover:text-slate-200 transition-colors">
-                    Inspect Suite →
+                    Deploy Suite →
                   </span>
                 </div>
-              </Link>
+              </button>
             </motion.div>
           ))}
         </div>
