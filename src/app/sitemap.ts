@@ -9,6 +9,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 1.0,
+      images: [
+        `${SITE_URL}/muhammed-abdullah-bajwa.jpg`,
+        `${SITE_URL}/vexalo-logo.jpg`,
+      ],
     },
   ];
 }
