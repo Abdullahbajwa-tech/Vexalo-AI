@@ -2,6 +2,24 @@ import React from "react";
 import { VEXEL_VERTICALS } from "@/lib/vexel-data";
 
 export function StructuredData() {
+  const founderSchema = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: "Muhammed Abdullah Bajwa",
+    jobTitle: "Founder",
+    url: "https://vexalo-ai.vercel.app/#about",
+    image: "https://vexalo-ai.vercel.app/muhammed-abdullah-bajwa.jpg",
+    worksFor: {
+      "@type": "Organization",
+      name: "Vexalo AI",
+      url: "https://vexalo-ai.vercel.app",
+    },
+    sameAs: [
+      "https://www.linkedin.com/in/abdullah-bajwa-dev/",
+      "https://github.com/Abdullahbajwa-tech",
+    ],
+  };
+
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -13,6 +31,8 @@ export function StructuredData() {
     founder: {
       "@type": "Person",
       name: "Muhammed Abdullah Bajwa",
+      url: "https://www.linkedin.com/in/abdullah-bajwa-dev/",
+      image: "https://vexalo-ai.vercel.app/muhammed-abdullah-bajwa.jpg",
     },
     sameAs: [
       "https://github.com/Abdullahbajwa-tech/Vexalo-AI",
@@ -46,7 +66,7 @@ export function StructuredData() {
         offers: {
           "@type": "Offer",
           priceCurrency: "USD",
-          price: product.price.replace(/[^0-9.]/g, "") || "49",
+          price: product.price.replace(/[^0-9.]/g, "") || "50",
         },
       },
     })),
@@ -93,6 +113,12 @@ export function StructuredData() {
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(founderSchema),
+        }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
