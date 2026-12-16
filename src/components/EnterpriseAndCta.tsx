@@ -18,7 +18,7 @@ export function EnterpriseAndCta({ onOpenInquiry }: EnterpriseAndCtaProps) {
     >
       <div id="about" className="mx-auto max-w-7xl px-6 lg:px-8">
         <motion.div
-          initial={{ opacity: 0, y: 16 }}
+          initial={false}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}

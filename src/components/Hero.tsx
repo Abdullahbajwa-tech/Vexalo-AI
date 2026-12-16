@@ -42,9 +42,12 @@ export function Hero({ onOpenInquiry }: HeroProps) {
 
           {/* Subheadline */}
           <p className="mt-6 text-lg text-slate-400 max-w-2xl mx-auto text-center leading-relaxed">
-            Vexalo AI is an applied AI development studio designing specialized
-            voice, chat, and workflow automation products across high-value
-            service industries.
+            Vexalo AI is an applied AI development studio founded by{" "}
+            <span className="text-slate-200 font-medium">
+              Muhammed Abdullah Bajwa
+            </span>
+            , designing specialized voice, chat, and workflow automation
+            products across high-value service industries.
           </p>
 
           {/* Primary CTAs */}

@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     template: "%s | Vexalo AI",
   },
   description:
-    "Vexalo AI is an applied AI development studio designing specialized voice, chat, and workflow automation products across Dental (SmileDesk), Real Estate (KeyDesk), MedSpa (GlowDesk), Legal (CaseDesk), and Agencies (Vexalo Partners).",
+    "Vexalo AI is an applied AI development studio founded by Muhammed Abdullah Bajwa, designing 24/7 autonomous voice, chat, and workflow automation systems across Dental (SmileDesk), Real Estate (KeyDesk), MedSpa (GlowDesk), Legal (CaseDesk), and Agencies (Vexalo Partners).",
   keywords: [
     "Vexalo AI",
     "autonomous AI systems",
@@ -67,13 +67,13 @@ export const metadata: Metadata = {
     siteName: "Vexalo AI",
     title: "Vexalo AI — Building Autonomous AI Systems for Modern Businesses",
     description:
-      "Applied AI development studio building 24/7 autonomous voice, chat, and scheduling platforms deployed in 7 days.",
+      "Applied AI development studio founded by Muhammed Abdullah Bajwa — building 24/7 autonomous voice, chat, and scheduling platforms deployed in 7 days.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Vexalo AI — Building Autonomous AI Systems for Modern Businesses",
     description:
-      "Applied AI development studio building 24/7 autonomous voice, chat, and scheduling platforms deployed in 7 days.",
+      "Applied AI development studio founded by Muhammed Abdullah Bajwa — building 24/7 autonomous voice, chat, and scheduling platforms deployed in 7 days.",
   },
   robots: {
     index: true,
