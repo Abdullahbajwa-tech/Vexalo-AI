@@ -25,7 +25,7 @@ export function StructuredData() {
     "@type": "Organization",
     name: "Vexalo AI",
     url: "https://vexalo-ai.vercel.app",
-    logo: "https://vexalo-ai.vercel.app/vexel-logo.svg",
+    logo: "https://vexalo-ai.vercel.app/vexalo-logo.jpg",
     description:
       "Vexalo AI is an applied AI development studio designing specialized voice, chat, and workflow automation products across high-value service industries.",
     founder: {

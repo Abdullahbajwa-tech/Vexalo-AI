@@ -12,9 +12,9 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: "#05070B",
     icons: [
       {
-        src: "/icon.svg",
+        src: "/vexalo-logo.jpg",
         sizes: "any",
-        type: "image/svg+xml",
+        type: "image/jpeg",
       },
     ],
   };
