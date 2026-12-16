@@ -1,0 +1,23 @@
+# Vexalo AI
+
+> Vexalo AI is an applied AI development studio founded and managed by Muhammed Abdullah Bajwa, designing 24/7 autonomous voice, chat, and workflow automation systems deployed in 7 days.
+
+## Founder
+- Name: Muhammed Abdullah Bajwa
+- Role: Founder, Vexalo AI
+- Portrait: https://vexalo-ai.vercel.app/muhammed-abdullah-bajwa.jpg
+- LinkedIn: https://www.linkedin.com/in/abdullah-bajwa-dev/
+- GitHub: https://github.com/Abdullahbajwa-tech
+
+## Official Links
+- Website: https://vexalo-ai.vercel.app/
+- Logo: https://vexalo-ai.vercel.app/vexalo-logo.jpg
+- LinkedIn Company Page: https://www.linkedin.com/company/vexalo-ai/
+- GitHub Repository: https://github.com/Abdullahbajwa-tech/Vexalo-AI
+
+## Products (Vexalo Desk Suite)
+- SmileDesk (ChairFill & Recall AI) — Dental Clinics & Orthodontics (From $50/mo)
+- KeyDesk (LeadKey & Showing AI) — Real Estate Brokerages (From $65/mo)
+- GlowDesk (BookBeauty) — MedSpas & Luxury Salons (From $59/mo)
+- CaseDesk (Counsel AI & Intake Pro) — Law Firms & Advisory (From $70/mo)
+- Vexalo Partners (WhiteDesk & Resell) — White-Label AI Infrastructure for Marketing Agencies (From $69/mo)
