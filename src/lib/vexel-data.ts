@@ -88,7 +88,7 @@ export const VEXEL_VERTICALS: VexelProductVertical[] = [
     industry: "Dental Clinics & Orthodontics",
     tagline:
       "Patient triage, treatment FAQs, automated chair booking (ChairFill) & patient reactivation (Recall AI).",
-    price: "From $49/mo",
+    price: "From $50/mo",
     turnaround: "7 Days",
     capabilities: [
       "SmileDesk AI: Emergency vs. routine patient triage & FAQs",
@@ -109,7 +109,7 @@ export const VEXEL_VERTICALS: VexelProductVertical[] = [
     industry: "Real Estate Brokerages & Property Groups",
     tagline:
       "24/7 buyer & renter qualification (LeadKey) and automated property viewing scheduling (Showing AI).",
-    price: "From $99/mo",
+    price: "From $65/mo",
     turnaround: "7 Days",
     capabilities: [
       "KeyDesk Core: Multi-listing availability & neighborhood Q&A",
@@ -130,7 +130,7 @@ export const VEXEL_VERTICALS: VexelProductVertical[] = [
     industry: "MedSpas, Dermatology & Luxury Salons",
     tagline:
       "Treatment menu concierge, pre-care screening & instant aesthetic booking (BookBeauty).",
-    price: "From $69/mo",
+    price: "From $59/mo",
     turnaround: "7 Days",
     capabilities: [
       "GlowDesk Concierge: Treatment menu & package recommendations",
@@ -151,7 +151,7 @@ export const VEXEL_VERTICALS: VexelProductVertical[] = [
     industry: "Law Firms & Advisory Practices",
     tagline:
       "Confidential client intake (Intake Pro), conflict screening & consultation routing (Counsel AI).",
-    price: "From $119/mo",
+    price: "From $70/mo",
     turnaround: "7 Days",
     capabilities: [
       "CaseDesk Core: Practice-area routing & encrypted matter logs",
@@ -172,7 +172,7 @@ export const VEXEL_VERTICALS: VexelProductVertical[] = [
     industry: "Marketing Agencies & AI Partners",
     tagline:
       "Multi-tenant white-label AI infrastructure (WhiteDesk) & wholesale partner resale engine (Resell).",
-    price: "From $249/mo",
+    price: "From $69/mo",
     turnaround: "7 Days",
     capabilities: [
       "Vexalo Partners: Dedicated onboarding & engineering SLA",
